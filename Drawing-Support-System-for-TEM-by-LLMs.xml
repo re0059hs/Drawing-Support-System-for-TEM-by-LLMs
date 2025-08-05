@@ -1,0 +1,205 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" version="28.0.7">
+  <diagram name="ページ1" id="kLe-RU0o9S5QHhZOCq6L">
+    <mxGraphModel dx="2115" dy="2392" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2-1" value="中学2年生の時に下振苗庄さんの漫才を見て、お笑い芸人を志すことを決意。&lt;div&gt;[SG]&lt;/div&gt;" style="shape=singleArrow;direction=north;whiteSpace=wrap;html=1;arrowWidth=1;horizontal=1;textDirection=vertical-rl;" parent="1" vertex="1">
+          <mxGeometry y="375" width="60" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="2-2" value="中学・高校時代はお笑いに関する活動はほとんどせず、卒業式前日に一度だけネタを披露。" style="rounded=0;whiteSpace=wrap;html=1;horizontal=1;direction=east;textDirection=vertical-rl;" parent="1" vertex="1">
+          <mxGeometry x="80" y="50" width="60" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="2-3" value="高校3年生の時にコロナ禍での受験を経験。&lt;div&gt;[OPP]&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;horizontal=1;direction=east;textDirection=vertical-rl;" parent="1" vertex="1">
+          <mxGeometry x="280" y="-75" width="60" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="2-4" value="立命館大学の総合心理学部に入学。&lt;div&gt;[BFP]&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;horizontal=1;direction=east;textDirection=vertical-rl;" parent="1" vertex="1">
+          <mxGeometry x="480" y="100" width="60" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="2-5" value="コロナ禍でサークルの勧誘活動がなく、サークルに所属せず。&lt;div&gt;[OPP]&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;horizontal=1;direction=east;textDirection=vertical-rl;" parent="1" vertex="1">
+          <mxGeometry x="680" y="-50" width="60" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="2-6" value="オンライン授業を中心に大学生活をスタート。&lt;div&gt;[OPP]&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;horizontal=1;direction=east;textDirection=vertical-rl;" parent="1" vertex="1">
+          <mxGeometry x="880" y="-25" width="60" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="2-7" value="オリターとして新入生支援の学生団体に所属。&lt;div&gt;[BFP]&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;horizontal=1;direction=east;textDirection=vertical-rl;" parent="1" vertex="1">
+          <mxGeometry x="1080" y="75" width="60" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="2-8" value="働くことを考えず、お笑い芸人になることを目指していた。" style="rounded=0;whiteSpace=wrap;html=1;horizontal=1;direction=east;textDirection=vertical-rl;" parent="1" vertex="1">
+          <mxGeometry x="1280" y="150" width="60" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="2-9" value="エンカレッジという就職活動支援団体の存在を知る。&lt;div&gt;[SG]&lt;/div&gt;" style="shape=singleArrow;direction=north;whiteSpace=wrap;html=1;arrowWidth=1;horizontal=1;textDirection=vertical-rl;" parent="1" vertex="1">
+          <mxGeometry x="1480" y="375" width="60" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="2-10" value="2回生の終わりに就職活動を考え始める。" style="rounded=0;whiteSpace=wrap;html=1;horizontal=1;direction=east;textDirection=vertical-rl;" parent="1" vertex="1">
+          <mxGeometry x="1680" y="175" width="60" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="2-11" value="自己分析を行い、就職活動の準備を開始。&lt;div&gt;[BFP]&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;horizontal=1;direction=east;textDirection=vertical-rl;" parent="1" vertex="1">
+          <mxGeometry x="1880" y="200" width="60" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="2-12" value="ITとテレビ業界に興味を持ち、業界研究を進める。&lt;div&gt;[BFP]&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;horizontal=1;direction=east;textDirection=vertical-rl;" parent="1" vertex="1">
+          <mxGeometry x="2080" y="175" width="60" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="2-13" value="夏休みにはインターンシップに応募し、エントリーシートの準備を行う。&lt;div&gt;[BFP]&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;horizontal=1;direction=east;textDirection=vertical-rl;" parent="1" vertex="1">
+          <mxGeometry x="2280" y="150" width="60" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="2-14" value="テレビ局の選考に向けて準備を進める。&lt;div&gt;[BFP]&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;horizontal=1;direction=east;textDirection=vertical-rl;" parent="1" vertex="1">
+          <mxGeometry x="2480" y="125" width="60" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="2-15" value="飲食業界で初めて内定を得るが、承諾せず。&lt;div&gt;[BFP]&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;horizontal=1;direction=east;textDirection=vertical-rl;" parent="1" vertex="1">
+          <mxGeometry x="2680" y="100" width="60" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="2-16" value="IT業界に絞り、就職活動を継続。&lt;div&gt;[BFP]&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;horizontal=1;direction=east;textDirection=vertical-rl;" parent="1" vertex="1">
+          <mxGeometry x="2880" y="150" width="60" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="2-17" value="システムエンジニアとしての内定を承諾。&lt;div&gt;[BFP]&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;horizontal=1;direction=east;textDirection=vertical-rl;" parent="1" vertex="1">
+          <mxGeometry x="3080" y="225" width="60" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="2-18" value="留学生との交流や新しい言語の勉強を開始。&lt;div&gt;[BFP]&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;horizontal=1;direction=east;textDirection=vertical-rl;" parent="1" vertex="1">
+          <mxGeometry x="3280" y="125" width="60" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="2-19" value="お笑い芸人としての自分のスタイルを模索。&lt;div&gt;[BFP]&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;horizontal=1;direction=east;textDirection=vertical-rl;" parent="1" vertex="1">
+          <mxGeometry x="3480" y="175" width="60" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="2-20" value="メディア心理学のゼミに所属。&lt;div&gt;[BFP]&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;horizontal=1;direction=east;textDirection=vertical-rl;" parent="1" vertex="1">
+          <mxGeometry x="3680" y="100" width="60" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="2-21" value="システムエンジニアとしてのキャリアをスタート。&lt;div&gt;[BFP]&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;horizontal=1;direction=east;textDirection=vertical-rl;" parent="1" vertex="1">
+          <mxGeometry x="3880" y="200" width="60" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="2-22" value="将来的にお笑い芸人として活動することを視野に入れる。&lt;div&gt;[BFP]&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;horizontal=1;direction=east;textDirection=vertical-rl;" parent="1" vertex="1">
+          <mxGeometry x="4080" y="225" width="60" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="2-23" value="日本と韓国で活躍できるお笑い芸人を目指す。&lt;div&gt;[BFP]&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;horizontal=1;direction=east;textDirection=vertical-rl;" parent="1" vertex="1">
+          <mxGeometry x="4280" y="250" width="60" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="2-24" value="韓国語の習得を進める。&lt;div&gt;[BFP]&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;horizontal=1;direction=east;textDirection=vertical-rl;" parent="1" vertex="1">
+          <mxGeometry x="4480" y="200" width="60" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="2-25" value="IT業界での経験を積み、技術力を高める。&lt;div&gt;[BFP]&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;horizontal=1;direction=east;textDirection=vertical-rl;" parent="1" vertex="1">
+          <mxGeometry x="4680" y="175" width="60" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="2-26" value="トヨタなどの大手企業でのプロジェクトに参加する可能性を考慮。&lt;div&gt;[BFP]&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;horizontal=1;direction=east;textDirection=vertical-rl;" parent="1" vertex="1">
+          <mxGeometry x="4880" y="150" width="60" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="2-27" value="フリーランスとしての活動は考えていない。" style="rounded=0;whiteSpace=wrap;html=1;horizontal=1;direction=east;textDirection=vertical-rl;" parent="1" vertex="1">
+          <mxGeometry x="5080" y="75" width="60" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="2-28" value="結婚やライフプランについては具体的な計画はない。" style="rounded=0;whiteSpace=wrap;html=1;horizontal=1;direction=east;textDirection=vertical-rl;" parent="1" vertex="1">
+          <mxGeometry x="5280" y="50" width="60" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="2-29" value="キャリアセンターのサービスに対する不満を持つ。&lt;div&gt;[SD]&lt;/div&gt;" style="shape=singleArrow;direction=south;whiteSpace=wrap;html=1;arrowWidth=1;horizontal=1;textDirection=vertical-rl;" parent="1" vertex="1">
+          <mxGeometry x="5480" y="-140" width="60" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="2-30" value="人間力を重視した就職活動の重要性を感じる。&lt;div&gt;[EFP]&lt;/div&gt;" style="shape=ext;double=1;whiteSpace=wrap;html=1;horizontal=1;direction=east;textDirection=vertical-rl;" parent="1" vertex="1">
+          <mxGeometry x="5680" y="500" width="60" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="2-31" value="人間力を重視しない就職活動の重要性を感じない。&lt;div&gt;[P-EFP]&lt;/div&gt;" style="shape=ext;double=1;whiteSpace=wrap;html=1;horizontal=1;direction=east;textDirection=vertical-rl;" parent="1" vertex="1">
+          <mxGeometry x="5680" y="250" width="60" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="3-1" value="" style="endArrow=blockThin;html=1;rounded=0;horizontal=1;textDirection=vertical-rl;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="2-2" target="2-3" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3-2" value="" style="endArrow=blockThin;html=1;rounded=0;horizontal=1;textDirection=vertical-rl;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="2-4" target="2-5" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3-3" value="" style="endArrow=blockThin;html=1;rounded=0;horizontal=1;textDirection=vertical-rl;" parent="1" source="2-7" target="2-8" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3-4" value="" style="endArrow=blockThin;html=1;rounded=0;horizontal=1;textDirection=vertical-rl;" parent="1" source="2-8" target="2-10" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3-5" value="" style="endArrow=blockThin;html=1;rounded=0;horizontal=1;textDirection=vertical-rl;" parent="1" source="2-10" target="2-11" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3-6" value="" style="endArrow=blockThin;html=1;rounded=0;horizontal=1;textDirection=vertical-rl;" parent="1" source="2-11" target="2-12" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3-7" value="" style="endArrow=blockThin;html=1;rounded=0;horizontal=1;textDirection=vertical-rl;" parent="1" source="2-12" target="2-13" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3-8" value="" style="endArrow=blockThin;html=1;rounded=0;horizontal=1;textDirection=vertical-rl;" parent="1" source="2-13" target="2-14" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3-9" value="" style="endArrow=blockThin;html=1;rounded=0;horizontal=1;textDirection=vertical-rl;" parent="1" source="2-14" target="2-15" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3-10" value="" style="endArrow=blockThin;html=1;rounded=0;horizontal=1;textDirection=vertical-rl;" parent="1" source="2-15" target="2-16" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3-11" value="" style="endArrow=blockThin;html=1;rounded=0;horizontal=1;textDirection=vertical-rl;" parent="1" source="2-16" target="2-17" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3-12" value="" style="endArrow=blockThin;html=1;rounded=0;horizontal=1;textDirection=vertical-rl;" parent="1" source="2-17" target="2-18" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3-13" value="" style="endArrow=blockThin;html=1;rounded=0;horizontal=1;textDirection=vertical-rl;" parent="1" source="2-18" target="2-19" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3-14" value="" style="endArrow=blockThin;html=1;rounded=0;horizontal=1;textDirection=vertical-rl;" parent="1" source="2-19" target="2-20" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3-15" value="" style="endArrow=blockThin;html=1;rounded=0;horizontal=1;textDirection=vertical-rl;" parent="1" source="2-20" target="2-21" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3-16" value="" style="endArrow=blockThin;html=1;rounded=0;horizontal=1;textDirection=vertical-rl;" parent="1" source="2-21" target="2-22" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3-17" value="" style="endArrow=blockThin;html=1;rounded=0;horizontal=1;textDirection=vertical-rl;" parent="1" source="2-22" target="2-23" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3-18" value="" style="endArrow=blockThin;html=1;rounded=0;horizontal=1;textDirection=vertical-rl;" parent="1" source="2-23" target="2-24" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3-19" value="" style="endArrow=blockThin;html=1;rounded=0;horizontal=1;textDirection=vertical-rl;" parent="1" source="2-24" target="2-25" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3-20" value="" style="endArrow=blockThin;html=1;rounded=0;horizontal=1;textDirection=vertical-rl;" parent="1" source="2-25" target="2-26" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3-21" value="" style="endArrow=blockThin;html=1;rounded=0;horizontal=1;textDirection=vertical-rl;" parent="1" source="2-26" target="2-27" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3-22" value="" style="endArrow=blockThin;html=1;rounded=0;horizontal=1;textDirection=vertical-rl;" parent="1" source="2-27" target="2-28" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3-23" value="" style="endArrow=blockThin;html=1;rounded=0;horizontal=1;textDirection=vertical-rl;" parent="1" source="2-28" target="2-30" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3-24" value="" style="endArrow=blockThin;html=1;rounded=0;horizontal=1;textDirection=vertical-rl;dashed=1;" parent="1" source="2-28" target="2-31" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="timeStart1" value="" style="opacity=0;" parent="1" vertex="1">
+          <mxGeometry y="750" width="1" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="timeEnd1" value="" style="opacity=0;" parent="1" vertex="1">
+          <mxGeometry x="5860" y="750" width="1" height="1" as="geometry" />
+        </mxCell>
+        <mxCell id="timeArrow1" style="endArrow=classic;strokeWidth=2;" parent="1" source="timeStart1" target="timeEnd1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="timeLabel1" value="非可逆的時間" style="text;html=1;fontSize=14;" parent="1" vertex="1">
+          <mxGeometry y="760" width="80" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="2YydTUGu4xmU5K5wFXWC-1" value="" style="endArrow=blockThin;html=1;rounded=0;horizontal=1;textDirection=vertical-rl;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="2-3" target="2-4" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="380" y="133" as="sourcePoint" />
+            <mxPoint x="520" y="30" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2YydTUGu4xmU5K5wFXWC-2" value="" style="endArrow=blockThin;html=1;rounded=0;horizontal=1;textDirection=vertical-rl;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="2-5" target="2-6" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="760" y="153" as="sourcePoint" />
+            <mxPoint x="900" y="50" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2YydTUGu4xmU5K5wFXWC-3" value="" style="endArrow=blockThin;html=1;rounded=0;horizontal=1;textDirection=vertical-rl;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" target="2-7" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="941" y="80" as="sourcePoint" />
+            <mxPoint x="1110" y="100" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
